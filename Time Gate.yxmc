@@ -1,0 +1,965 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlteryxDocument yxmdVer="2026.4" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="56" y="54" width="1200" height="60" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text />
+          <Font name="Inter" size="20.25" style="1" />
+          <TextColor name="White" />
+          <FillColor r="30" g="30" b="30" />
+          <Shape shape="0" />
+          <Justification Justification="4" />
+          <BG_Image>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</BG_Image>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="144" y="126" width="1112" height="40" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>Time Gate Macro</Text>
+          <Font name="Inter" size="24" style="1" />
+          <TextColor r="30" g="30" b="30" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="3" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="144" y="174" width="1112" height="24" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>This macro enables users to cancel workflows running outside of defined business hours to prevent automated schedules from executing when it is not required.</Text>
+          <Font name="Inter" size="9.75" style="0" />
+          <TextColor r="30" g="30" b="30" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="3" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="42">
+  <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+    <Position x="56" y="126" width="72" height="72" />
+  </GuiSettings>
+  <Properties>
+    <Configuration>
+      <Text />
+      <Font name="Inter" size="8.25" style="0" />
+      <TextColor r="30" g="30" b="30" />
+      <FillColor name="White" />
+      <Shape shape="3" />
+      <Justification Justification="4" />
+      <BG_Image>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</BG_Image>
+    </Configuration>
+    <Annotation DisplayMode="0">
+      <Name />
+      <DefaultAnnotationText />
+      <Left value="False" />
+    </Annotation>
+  </Properties>
+</Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="35">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.LabelGroup.LabelGroup">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="37">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Label.Label">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="41">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Label.Label">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Label.Label">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="55" y="393" width="170" height="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Data input</Caption>
+          <Style TextColor="#1E1E1E" FillColor="#F0F0F0" BorderColor="#1E1E1E" Transparency="25" Margin="24" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Data ingestion</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="80" y="442" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="6">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="188" y="554" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="22">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+            <Position x="128" y="450" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <UseFileInput value="False" />
+              <Name>Input</Name>
+              <Abbrev />
+              <ShowFieldMap value="False" />
+              <Optional value="True" />
+              <TextInput>
+                <Configuration>
+                  <NumRows value="1" />
+                  <Fields>
+                    <Field name="__dummy_time_gate" />
+                  </Fields>
+                  <Data>
+                    <r>
+                      <c>placeholder</c>
+                    </r>
+                  </Data>
+                </Configuration>
+              </TextInput>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Input</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="True" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="__dummy_time_gate" size="2147483647" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="246" y="392" width="819" height="199" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Data processing</Caption>
+          <Style TextColor="#1e1e1e" FillColor="#f0f0f0" BorderColor="#1e1e1e" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Data processing</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="7">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="271" y="441" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="8">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="1028" y="554" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="23">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="272" y="486" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="1" />
+              <Fields>
+                <Field name="__time_gate_guard" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>1</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="__time_gate_guard" source="TextInput:" type="Int32" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+        <Node ToolID="24">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="446" y="486" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="DateTimeHour(DateTimeNow()) &lt; ToNumber([StartHour]) OR DateTimeHour(DateTimeNow()) &gt;= ToNumber([EndHour])" field="__time_gate_outside_hours" size="1" type="Bool" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="2">
+              <Name />
+              <DefaultAnnotationText>__time_gate_outside_hours = DateTimeHour(DateTimeNow()) &lt; ToNumber([StartHour]) OR DateTime...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="__time_gate_guard" source="TextInput:" type="Int32" />
+                <Field name="__time_gate_outside_hours" source="Formula: DateTimeHour(DateTimeNow()) &lt; ToNumber([StartHour]) OR DateTimeHour(DateTimeNow()) &gt;= ToNumber([EndHour])" type="Bool" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="25">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Message.Message">
+            <Position x="620" y="486" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <When>Filter</When>
+              <Filter>[__time_gate_outside_hours]</Filter>
+              <Type>Error</Type>
+              <Priority>High</Priority>
+              <Transient>False</Transient>
+              <MessageExpression>IIF([UseCustomError] == "True" AND !IsEmpty([ErrorMessage]), [ErrorMessage], "This job is running outside of business hours.")</MessageExpression>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="__time_gate_guard" source="TextInput:" type="Int32" />
+                <Field name="__time_gate_outside_hours" source="Formula: DateTimeHour(DateTimeNow()) &lt; ToNumber([StartHour]) OR DateTimeHour(DateTimeNow()) &gt;= ToNumber([EndHour])" type="Bool" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMessage" />
+        </Node>
+        <Node ToolID="26">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+            <Position x="794" y="462" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <CartesianMode>Allow</CartesianMode>
+              <SelectConfiguration>
+                <Configuration outputConnection="Output">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="__dummy_time_gate" size="2147483647" source="TextInput:" type="V_String" />
+                <Field name="__time_gate_guard" source="TextInput:" type="Int32" />
+                <Field name="__time_gate_outside_hours" source="Formula: DateTimeHour(DateTimeNow()) &lt; ToNumber([StartHour]) OR DateTimeHour(DateTimeNow()) &gt;= ToNumber([EndHour])" type="Bool" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+        </Node>
+        <Node ToolID="27">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="968" y="462" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="__dummy_time_gate" selected="False" />
+                <SelectField field="__time_gate_guard" selected="False" />
+                <SelectField field="__time_gate_outside_hours" selected="True" rename="IsOutsideBusinessHours" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="IsOutsideBusinessHours" source="Formula: DateTimeHour(DateTimeNow()) &lt; ToNumber([StartHour]) OR DateTimeHour(DateTimeNow()) &gt;= ToNumber([EndHour])" type="Bool" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="1087" y="393" width="170" height="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Data output</Caption>
+          <Style TextColor="#1E1E1E" FillColor="#F0F0F0" BorderColor="#1E1E1E" Transparency="25" Margin="24" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Data output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="16">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="1112" y="442" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="17">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="1220" y="554" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="28">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+            <Position x="1112" y="462" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Name>Output</Name>
+              <Abbrev />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Output</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="34">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="54" y="209" width="1203" height="169" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Interface</Caption>
+          <Style TextColor="#1e1e1e" FillColor="#f0f0f0" BorderColor="#1e1e1e" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Interface</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="32">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="79" y="258" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="33">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="1220" y="342" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="29">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.TextBox.QuestionTextBox">
+            <Position x="608" y="270" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Name>ErrorMessage</Name>
+              <Description>Custom Error Message (optional override)</Description>
+              <Default>This job is running outside of business hours.</Default>
+              <Password value="False" />
+              <Multiline value="False" />
+              <Hidden value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name>Text Box Error</Name>
+              <DefaultAnnotationText>Text Box Error</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="30">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.NumericUpDown.NumericUpDown">
+            <Position x="272" y="269" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Name>StartHour</Name>
+              <Description>Start of the business day (24h, e.g., 8 for 08:00)</Description>
+              <Default value="8" />
+              <Minimum value="0" />
+              <Maximum value="24" />
+              <Increment value="1" />
+              <Decimals value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name>Numeric Up Down Start</Name>
+              <DefaultAnnotationText>Numeric Up Down Start</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="31">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.NumericUpDown.NumericUpDown">
+            <Position x="440" y="269" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Name>EndHour</Name>
+              <Description>End of the business day (24h, e.g., 18 for 18:00)</Description>
+              <Default value="18" />
+              <Minimum value="0" />
+              <Maximum value="24" />
+              <Increment value="1" />
+              <Decimals value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name>Numeric Up Down End</Name>
+              <DefaultAnnotationText>Numeric Up Down End</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="36">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.CheckBoxGroup.CheckBoxGroup">
+            <Position x="786" y="270" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name>Check Box Error</Name>
+              <DefaultAnnotationText>Check Box Error</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="38">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.CheckBoxGroup.CheckBoxGroup">
+            <Position x="930" y="270" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name>Check Box Output</Name>
+              <DefaultAnnotationText>Check Box Output</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="39">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="1086" y="270" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name>Action Output</Name>
+              <DefaultAnnotationText>Action Output</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="26" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="26" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="Output" />
+      <Destination ToolID="24" Connection="Input" />
+    </Connection>
+    <Connection name="StartHour" Wireless="True">
+      <Origin ToolID="30" Connection="Question" />
+      <Destination ToolID="24" Connection="Question" />
+    </Connection>
+    <Connection name="EndHour" Wireless="True">
+      <Origin ToolID="31" Connection="Question" />
+      <Destination ToolID="24" Connection="Question" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection name="ErrorMessage" Wireless="True">
+      <Origin ToolID="29" Connection="Question" />
+      <Destination ToolID="25" Connection="Question" />
+    </Connection>
+    <Connection name="UseCustomError" Wireless="True">
+      <Origin ToolID="36" Connection="Question" />
+      <Destination ToolID="25" Connection="Question" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection name="Time Gate" Wireless="True">
+      <Origin ToolID="39" Connection="Action" />
+      <Destination ToolID="27" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="Output" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection name="Time Gate" Wireless="True">
+      <Origin ToolID="38" Connection="Question" />
+      <Destination ToolID="39" Connection="Question" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="True" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="True" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="True" />
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Numeric Up Down Start</Name>
+        <Value>8</Value>
+        <IsNumeric value="True" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Numeric Up Down End</Name>
+        <Value>18</Value>
+        <IsNumeric value="True" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Text Box Error</Name>
+        <Value>This job is running outside of business hours.</Value>
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Check Box Error</Name>
+        <Value>False</Value>
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Check Box Output</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Time Gate</Name>
+      <Description>This macro enables users to cancel workflows running outside of defined business hours to prevent automated schedules from executing when it is not required.</Description>
+      <RootToolName>Time Gate</RootToolName>
+      <ToolVersion>1.0.0</ToolVersion>
+      <ToolInDb value="False" />
+      <CategoryName>Laboratory</CategoryName>
+      <SearchTags>time, gate, error, stop, schedule, business hours</SearchTags>
+      <Author>Florian CARRIER</Author>
+      <Company>Alteryx</Company>
+      <Copyright>2026</Copyright>
+      <DescriptionLink actual="https://github.com/Akaizoku/alteryx-time-gate" displayed="Alteryx Time Gate Macro" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="8cf0c749-8ec2-4e1a-bd40-90b6b5471b09" />
+      <Telemetry>
+        <PreviousWorkflowId value="80fba769-2ef1-4329-a573-5e6a855fba91" />
+        <OriginWorkflowId value="fa4d582c-a21e-4cac-a44c-e0344f312e23" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Template>
+      <Owner>Florian Carrier</Owner>
+      <FileName>Solution Engineering.yxtd</FileName>
+      <TemplateImage>iVBORw0KGgoAAAANSUhEUgAAAKAAAABSCAYAAADTld8/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAVBSURBVHhe7ZvBaxx1FMfzBwge7KVoc2igEhAsiIEaELXQVqzFElZQUgIaSkO1SVattrtb25JQ2exORZFS20Oh0EOropiDIu1BwV48mIMHBVGwipYqipgmTZMnL/DC2zfz213ZnXkb8x34kNk3v/ebN7/5zG/2lzZd3d3dBIAXXTYAQJZAQOAKBASuQEDgCgQErkBA4AoEBK5AQOAKBASuQEDgCgQErkBA4AoEBK5AQOAKBASuQEDgCgQErkBA4AoEBK5AQOAKBASuQEDgCgQErtQI2NvbS/l8nvr6+moaIY64jreT2AzY399PPT09sYaII54GMQEByBIICFyBgMAVCAhcaXoVnBuP6O6BiO7cfnyFdTtP0Jbx9xBfY/F2EpsBQ6ueDbk3qWv0ZwDaixUtxLKtNhmAVrGihYCAIBWsaCEgIEgFK1oICAhSQUtWbxXMq6FYMgCtYme6TlwFP1C5voyNW9aXfm2qnW5vY80i59LYNs3QSg31SKvftmNFC+HxCr7j4C/0xffz9N31hWV4n2O2nbD/0p/Em43r/kSUR96+QWev/hNr0yxyrg9mbq5g2zSi1RpCpNVvKljRQngIOHj+jxqheFB5cOUzy6SfdJFCz4RaOulP8vSsZfvi/U0Tv9Xka5Jkr5cjMf1TaqiXl1SbjUk+/xQa9ZtUjz1vJljRQngIuOvM7yuzDO/LIPHAyozI2+Hpv5bjIoWWgwdX9qU996dlDfXFMZ2ja5N87p/hGx3K4XPwJrO55Ol6G+XxxmOQFON8uQb53Gy/uh47/plgRQvhISDDAyoDyBsPngwsH+cZkTeWs5GAet/epFBfOq7rkuPy+mVxQzkiiI5bAevl2bZJMd7kAbXxUL+2Hn19maEl67RVMA8OC8j7MlPx4E1d/nvlaRapZAayA99IwEZ92TxBH0+K6Rz+6mDPkSSQzePaeNPfM5NitpZG/Ybq0deSGXam66RVsHxnYwnldaz3WVC+IfI0y4DrtjzY9iZwnm0b6kvn6drkOB8TQjlyHXIOyWskCtfG9Ui9TFLsvwoYqkdfX2ZY0UJ4vYJ5sORJl9mQ4X2ZEXjG0jHe51ei5EgsFG/UF8d0H/q4pl4Oy8CfRQo+Lu3r5cn184MktdmYvcZm+k2qR19fZljRQngJ+H+Ab66s4PkB0LOVBx1VjxUtBARsDZlx9EzmScfUY0ULAQFBKmjJOm0VDNYAdqbrpFUwWAMMbH6aorF1FB1YT9GLGyjav5GikXsp2ncfRXs3U3X4Qao+9xBNvjJOR05coCOTl6g08SGVjk9T6einVHr9CpVKn1OxcJWKh76i4mszVDz4DT2c/zF+MgAsLN/Slbto6bN7aOmTTbQ4fT8tfrSFFt9/jG5f3Em3L+Ro4fwQLZzbRwtn83TrdIFuvTNB829Vaf7kKZqvnKO5Ny7S3MTHNHfsMs2VvqSbh7+mwks/xE8GgIVnvnbLN/vqt1QYvxY/GQAWfu22W77Zl3+iwugq+f9owBf+ztdu+WbHbtCp0ZnY35OG/s4U8dUVbyddua0baxYcZ8Z20MnnH6Xq0Faq7tlBlcEnqfLsbnp37zBFz+yhSm6IpgaGaWr3CE09dYBODx6l6q5DVH6iSOXHj1F5+ySVt5VpZNsLiavp0Cob8dUVbxexX8MAkCUQELgCAYErEBC40vS/BSOOeBrEZsDQqgdxxNMgJiAAWQIBgSsQELgCAYErEBC4AgGBKxAQuAIBgSsQELgCAYErEBC4AgGBKxAQuAIBgSsQELgCAYErEBC4AgGBKxAQuAIBgSv/Ao6Gd9SwX9gTAAAAAElFTkSuQmCC</TemplateImage>
+      <Description>Solution Engineering workflow template with banner</Description>
+    </Template>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>UpdateValueFormula</Type>
+              <Description />
+              <ToolId value="39" />
+              <Expression>[Time Gate]</Expression>
+              <Destination>27/SelectFields/SelectField[@field='__time_gate_outside_hours']/@selected</Destination>
+              <Mode>Expression</Mode>
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Parameters</Description>
+          <Name>Tab (21)</Name>
+          <ToolId value="21" />
+          <Questions>
+            <Question>
+              <Type>Label</Type>
+              <Description>This macro generates an error when execution occurs outside of defined business hours so scheduled jobs do not run when not required.</Description>
+              <Name>Label (37)</Name>
+              <ToolId value="37" />
+            </Question>
+            <Question>
+              <Type>Label</Type>
+              <Description>Enable "Cancel Running Workflow on Error" in the parent workflow's runtime configuration to ensure execution stops when triggered.</Description>
+              <Name>Label (41)</Name>
+              <ToolId value="41" />
+            </Question>
+            <Question>
+              <Type>LabelGroup</Type>
+              <Description>Business Hours</Description>
+              <Name>LabelGroup (35)</Name>
+              <ToolId value="35" />
+              <Questions>
+                <Question>
+                  <Type>NumericUpDown</Type>
+                  <Description>Start of the business day (24h, e.g., 8 for 08:00)</Description>
+                  <Name>Numeric Up Down Start</Name>
+                  <ToolId value="30" />
+                  <Minimum value="0" />
+                  <Maximum value="24" />
+                  <Increment value="1" />
+                  <Default value="8" />
+                  <Decimals value="0" />
+                </Question>
+                <Question>
+                  <Type>NumericUpDown</Type>
+                  <Description>End of the business day (24h, e.g., 18 for 18:00)</Description>
+                  <Name>Numeric Up Down End</Name>
+                  <ToolId value="31" />
+                  <Minimum value="0" />
+                  <Maximum value="24" />
+                  <Increment value="1" />
+                  <Default value="18" />
+                  <Decimals value="0" />
+                </Question>
+              </Questions>
+            </Question>
+            <Question>
+              <Type>BooleanGroup</Type>
+              <Description>Custom error message</Description>
+              <Name>Check Box Error</Name>
+              <ToolId value="36" />
+              <Questions>
+                <Question>
+                  <Type>TextBox</Type>
+                  <Description>Error message to display</Description>
+                  <Name>Text Box Error</Name>
+                  <ToolId value="29" />
+                  <Default>This job is running outside of business hours.</Default>
+                  <Password value="False" />
+                  <Multiline value="False" />
+                  <Hidden value="False" />
+                </Question>
+              </Questions>
+              <Default value="False" />
+              <Collapsable value="True" />
+            </Question>
+            <Question>
+              <Type>BooleanGroup</Type>
+              <Description>Output time gate results</Description>
+              <Name>Check Box Output</Name>
+              <ToolId value="38" />
+              <Questions>
+                <Question>
+                  <Type>Label</Type>
+                  <Description>A new boolean field 'IsOutsideBusinessHours' will be added to the output.</Description>
+                  <Name>Label (40)</Name>
+                  <ToolId value="40" />
+                </Question>
+              </Questions>
+              <Default value="True" />
+              <Collapsable value="True" />
+            </Question>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description>Macro Input (22)</Description>
+              <Name>Macro Input (22)</Name>
+              <ToolId value="22" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (28)</Description>
+              <Name>Macro Output (28)</Name>
+              <ToolId value="28" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="True" />
+      <MacroCustomHelpLink>https://github.com/Akaizoku/alteryx-time-gate</MacroCustomHelpLink>
+      <MacroDynamicOutputFields value="True" />
+      <MacroImage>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</MacroImage>
+      <MacroInputs />
+      <MacroOutputs />
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="22" Selected="True" />
+        <Tool ToolId="28" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>
