@@ -21,10 +21,13 @@ jobs:
 
       - name: Install PSAYX module
         run: |
-          Install-Module -Name PSAYX -Repository PSGallery -Force -Scope CurrentUser
+          $ErrorActionPreference = "Stop"
+          Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+          Install-Module -Name PSAYX -Repository PSGallery -Force -AllowClobber -Scope CurrentUser
 
       - name: Build YXI package
         run: |
+          $ErrorActionPreference = "Stop"
           $tag = "${{ github.ref_name }}"
           $version = $tag.TrimStart("v")
           .\Resources\Build-YXI.ps1 -Version $version
@@ -38,12 +41,22 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          $ErrorActionPreference = "Stop"
           $tag = "${{ github.ref_name }}"
-          gh release view $tag *> $null
+          $assetsJson = gh release view $tag --json assets 2>$null
           if ($LASTEXITCODE -eq 0) {
+            $assets = ($assetsJson | ConvertFrom-Json).assets
+            $existingYxi = $assets | Where-Object { $_.name -like "*.yxi" }
+            if ($existingYxi) {
+              Write-Host "Release $tag already has a YXI asset ($($existingYxi.name -join ', ')). Skipping upload."
+              exit 0
+            }
             gh release upload $tag "$env:YXI_PATH" --clobber
           } else {
             gh release create $tag "$env:YXI_PATH" `
               --title "Time Gate $tag" `
               --generate-notes
+          }
+          if ($LASTEXITCODE -ne 0) {
+            throw "gh release command failed with exit code $LASTEXITCODE"
           }
